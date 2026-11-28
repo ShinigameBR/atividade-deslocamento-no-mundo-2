@@ -1,0 +1,11 @@
+# Dependências e arquivos de configuração do harness (não fazem parte da entrega)
+node_modules/
+package.json
+package-lock.json
+.opencode/
+*.log
+
+# Artefatos de Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

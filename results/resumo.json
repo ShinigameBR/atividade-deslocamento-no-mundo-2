@@ -1,0 +1,1007 @@
+{
+  "grupos": {
+    "S1 — slide 4x4, sem custos": [
+      {
+        "algoritmo": "Distância pura (custo uniforme)",
+        "custo_medio": 6.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 7,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "Dijkstra (h = 0)",
+        "custo_medio": 6.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 16,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "A* (h = Manhattan)",
+        "custo_medio": 6.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 7,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "A* (w = 1,5)",
+        "custo_medio": 6.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 7,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "A* (w = 2)",
+        "custo_medio": 6.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 7,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "A* (w = 3)",
+        "custo_medio": 6.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 7,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "Guloso (só h)",
+        "custo_medio": 6.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 7,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      }
+    ],
+    "S2 — FrozenLake8x8-v1, sem custos": [
+      {
+        "algoritmo": "Distância pura (custo uniforme)",
+        "custo_medio": 13.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 19,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "Dijkstra (h = 0)",
+        "custo_medio": 13.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 48,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "A* (h = Manhattan)",
+        "custo_medio": 13.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 19,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "A* (w = 1,5)",
+        "custo_medio": 13.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 19,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "A* (w = 2)",
+        "custo_medio": 13.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 19,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "A* (w = 3)",
+        "custo_medio": 15.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 18,
+        "expandidos_sd": 0.0,
+        "gap_medio": 15.384615384615385,
+        "gap_sd": 0.0,
+        "n": 1
+      },
+      {
+        "algoritmo": "Guloso (só h)",
+        "custo_medio": 15.0,
+        "custo_sd": 0.0,
+        "expandidos_medio": 18,
+        "expandidos_sd": 0.0,
+        "gap_medio": 15.384615384615385,
+        "gap_sd": 0.0,
+        "n": 1
+      }
+    ],
+    "S3 — 8x8 com terreno": [
+      {
+        "algoritmo": "Distância pura (custo uniforme)",
+        "custo_medio": 123.8,
+        "custo_sd": 15.504837954651444,
+        "expandidos_medio": 17.4,
+        "expandidos_sd": 2.913569784454954,
+        "gap_medio": 23.716512373004967,
+        "gap_sd": 14.497761214155357,
+        "n": 10
+      },
+      {
+        "algoritmo": "Dijkstra (h = 0)",
+        "custo_medio": 117.3,
+        "custo_sd": 12.074306973441121,
+        "expandidos_medio": 52.2,
+        "expandidos_sd": 3.2249030993194197,
+        "gap_medio": 17.342064871556193,
+        "gap_sd": 12.132172671332748,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (h = Manhattan)",
+        "custo_medio": 117.3,
+        "custo_sd": 12.074306973441121,
+        "expandidos_medio": 41.4,
+        "expandidos_sd": 9.191783770786218,
+        "gap_medio": 17.342064871556193,
+        "gap_sd": 12.132172671332748,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 1,5)",
+        "custo_medio": 116.3,
+        "custo_sd": 11.776152927750971,
+        "expandidos_medio": 33.1,
+        "expandidos_sd": 10.754327294422257,
+        "gap_medio": 16.416138945630266,
+        "gap_sd": 12.61181618756842,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 2)",
+        "custo_medio": 115.0,
+        "custo_sd": 9.26162932629987,
+        "expandidos_medio": 24.7,
+        "expandidos_sd": 9.866328823044793,
+        "gap_medio": 15.32770830402573,
+        "gap_sd": 12.919143402416804,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 3)",
+        "custo_medio": 114.8,
+        "custo_sd": 8.66410218468519,
+        "expandidos_medio": 17.4,
+        "expandidos_sd": 2.716206504995115,
+        "gap_medio": 15.174481116900237,
+        "gap_sd": 13.02311511672748,
+        "n": 10
+      },
+      {
+        "algoritmo": "Guloso (só h)",
+        "custo_medio": 115.0,
+        "custo_sd": 12.073846850849888,
+        "expandidos_medio": 17.2,
+        "expandidos_sd": 3.2249030993194197,
+        "gap_medio": 15.158538844706916,
+        "gap_sd": 13.150108162622681,
+        "n": 10
+      }
+    ],
+    "S4 — 8x8 com terreno + risco": [
+      {
+        "algoritmo": "Distância pura (custo uniforme)",
+        "custo_medio": 123.8,
+        "custo_sd": 15.504837954651444,
+        "expandidos_medio": 17.4,
+        "expandidos_sd": 2.913569784454954,
+        "gap_medio": 23.716512373004967,
+        "gap_sd": 14.497761214155357,
+        "n": 10
+      },
+      {
+        "algoritmo": "Dijkstra (h = 0)",
+        "custo_medio": 105.8,
+        "custo_sd": 10.69579356569675,
+        "expandidos_medio": 53.6,
+        "expandidos_sd": 3.806427312965386,
+        "gap_medio": 5.4829893772640945,
+        "gap_sd": 5.91062553732119,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (h = Manhattan)",
+        "custo_medio": 105.8,
+        "custo_sd": 10.69579356569675,
+        "expandidos_medio": 51.1,
+        "expandidos_sd": 5.342700108039422,
+        "gap_medio": 5.4829893772640945,
+        "gap_sd": 5.91062553732119,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 1,5)",
+        "custo_medio": 105.8,
+        "custo_sd": 10.69579356569675,
+        "expandidos_medio": 50.1,
+        "expandidos_sd": 5.97122730730924,
+        "gap_medio": 5.4829893772640945,
+        "gap_sd": 5.91062553732119,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 2)",
+        "custo_medio": 105.8,
+        "custo_sd": 10.69579356569675,
+        "expandidos_medio": 47.5,
+        "expandidos_sd": 7.3673453684334484,
+        "gap_medio": 5.4829893772640945,
+        "gap_sd": 5.91062553732119,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 3)",
+        "custo_medio": 105.8,
+        "custo_sd": 10.69579356569675,
+        "expandidos_medio": 41,
+        "expandidos_sd": 9.486832980505138,
+        "gap_medio": 5.4829893772640945,
+        "gap_sd": 5.91062553732119,
+        "n": 10
+      },
+      {
+        "algoritmo": "Guloso (só h)",
+        "custo_medio": 108.8,
+        "custo_sd": 11.477514248883917,
+        "expandidos_medio": 16.6,
+        "expandidos_sd": 1.6465452046971292,
+        "gap_medio": 8.425839743195384,
+        "gap_sd": 6.404793302635712,
+        "n": 10
+      }
+    ],
+    "S5 — 8x8 com terreno + risco + tráfego": [
+      {
+        "algoritmo": "Distância pura (custo uniforme)",
+        "custo_medio": 123.8,
+        "custo_sd": 15.504837954651444,
+        "expandidos_medio": 17.4,
+        "expandidos_sd": 2.913569784454954,
+        "gap_medio": 23.716512373004967,
+        "gap_sd": 14.497761214155357,
+        "n": 10
+      },
+      {
+        "algoritmo": "Dijkstra (h = 0)",
+        "custo_medio": 100.5,
+        "custo_sd": 10.783217413081207,
+        "expandidos_medio": 53.6,
+        "expandidos_sd": 3.687817782917155,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (h = Manhattan)",
+        "custo_medio": 100.5,
+        "custo_sd": 10.783217413081207,
+        "expandidos_medio": 52.4,
+        "expandidos_sd": 3.533962208186286,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 1,5)",
+        "custo_medio": 100.5,
+        "custo_sd": 10.783217413081207,
+        "expandidos_medio": 51.8,
+        "expandidos_sd": 3.6147844564602556,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 2)",
+        "custo_medio": 100.5,
+        "custo_sd": 10.783217413081207,
+        "expandidos_medio": 50.4,
+        "expandidos_sd": 4.427188724235731,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 3)",
+        "custo_medio": 100.5,
+        "custo_sd": 10.783217413081207,
+        "expandidos_medio": 47.5,
+        "expandidos_sd": 5.720334100576838,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "Guloso (só h)",
+        "custo_medio": 108.3,
+        "custo_sd": 15.413197807939358,
+        "expandidos_medio": 17,
+        "expandidos_sd": 2.260776661041756,
+        "gap_medio": 7.798943120443618,
+        "gap_sd": 10.863061378918475,
+        "n": 10
+      }
+    ],
+    "S6 — 16x16 com todos os custos": [
+      {
+        "algoritmo": "Distância pura (custo uniforme)",
+        "custo_medio": 260.1,
+        "custo_sd": 17.533776927214895,
+        "expandidos_medio": 38.8,
+        "expandidos_sd": 9.02835040918944,
+        "gap_medio": 30.473453080075238,
+        "gap_sd": 8.41624714425427,
+        "n": 10
+      },
+      {
+        "algoritmo": "Dijkstra (h = 0)",
+        "custo_medio": 199.6,
+        "custo_sd": 11.217050513491602,
+        "expandidos_medio": 221.2,
+        "expandidos_sd": 3.910100879630715,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (h = Manhattan)",
+        "custo_medio": 199.6,
+        "custo_sd": 11.217050513491602,
+        "expandidos_medio": 220.5,
+        "expandidos_sd": 4.089281382128433,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 1,5)",
+        "custo_medio": 199.6,
+        "custo_sd": 11.217050513491602,
+        "expandidos_medio": 220.1,
+        "expandidos_sd": 4.433458644845529,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 2)",
+        "custo_medio": 199.6,
+        "custo_sd": 11.217050513491602,
+        "expandidos_medio": 218.7,
+        "expandidos_sd": 5.478239782184704,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 3)",
+        "custo_medio": 199.6,
+        "custo_sd": 11.217050513491602,
+        "expandidos_medio": 214.1,
+        "expandidos_sd": 11.376877134492283,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "Guloso (só h)",
+        "custo_medio": 224.2,
+        "custo_sd": 21.93323201597673,
+        "expandidos_medio": 33.7,
+        "expandidos_sd": 3.497618237219913,
+        "gap_medio": 12.161820534095238,
+        "gap_sd": 5.918480659303222,
+        "n": 10
+      }
+    ],
+    "S7 — 8x8 com início/meta variáveis": [
+      {
+        "algoritmo": "Distância pura (custo uniforme)",
+        "custo_medio": 117.88888888888889,
+        "custo_sd": 12.83982519784094,
+        "expandidos_medio": 16.3,
+        "expandidos_sd": 6.019413038937711,
+        "gap_medio": 19.128890035531416,
+        "gap_sd": 9.322127811052207,
+        "n": 10
+      },
+      {
+        "algoritmo": "Dijkstra (h = 0)",
+        "custo_medio": 99.22222222222223,
+        "custo_sd": 10.389631583672466,
+        "expandidos_medio": 48.9,
+        "expandidos_sd": 16.769350348511153,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (h = Manhattan)",
+        "custo_medio": 99.22222222222223,
+        "custo_sd": 10.389631583672466,
+        "expandidos_medio": 48.6,
+        "expandidos_sd": 16.681326885672693,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 1,5)",
+        "custo_medio": 99.22222222222223,
+        "custo_sd": 10.389631583672466,
+        "expandidos_medio": 48,
+        "expandidos_sd": 16.55965646449896,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 2)",
+        "custo_medio": 99.22222222222223,
+        "custo_sd": 10.389631583672466,
+        "expandidos_medio": 47.5,
+        "expandidos_sd": 16.46713899457543,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 3)",
+        "custo_medio": 99.22222222222223,
+        "custo_sd": 10.389631583672466,
+        "expandidos_medio": 45.8,
+        "expandidos_sd": 16.09554803871762,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "Guloso (só h)",
+        "custo_medio": 108.44444444444444,
+        "custo_sd": 14.680864340282481,
+        "expandidos_medio": 14.4,
+        "expandidos_sd": 4.526465385804788,
+        "gap_medio": 9.206951131656488,
+        "gap_sd": 8.749686597114241,
+        "n": 10
+      }
+    ],
+    "S8 — mapa do notebook-base (Colab)": [
+      {
+        "algoritmo": "Distância pura (custo uniforme)",
+        "custo_medio": 217.1,
+        "custo_sd": 12.3868209534704,
+        "expandidos_medio": 39,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "Dijkstra (h = 0)",
+        "custo_medio": 217.1,
+        "custo_sd": 12.3868209534704,
+        "expandidos_medio": 40,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (h = Manhattan)",
+        "custo_medio": 217.1,
+        "custo_sd": 12.3868209534704,
+        "expandidos_medio": 40,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 1,5)",
+        "custo_medio": 217.1,
+        "custo_sd": 12.3868209534704,
+        "expandidos_medio": 40,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 2)",
+        "custo_medio": 217.1,
+        "custo_sd": 12.3868209534704,
+        "expandidos_medio": 40,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "A* (w = 3)",
+        "custo_medio": 217.1,
+        "custo_sd": 12.3868209534704,
+        "expandidos_medio": 40,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      },
+      {
+        "algoritmo": "Guloso (só h)",
+        "custo_medio": 217.1,
+        "custo_sd": 12.3868209534704,
+        "expandidos_medio": 39,
+        "expandidos_sd": 0.0,
+        "gap_medio": 0.0,
+        "gap_sd": 0.0,
+        "n": 10
+      }
+    ]
+  },
+  "tradeoff": [
+    {
+      "peso": 1.0,
+      "custo_real": 102.0,
+      "gap_pct": 0.0,
+      "expandidos": 51,
+      "comprimento": 14
+    },
+    {
+      "peso": 2.0,
+      "custo_real": 102.0,
+      "gap_pct": 0.0,
+      "expandidos": 47,
+      "comprimento": 14
+    },
+    {
+      "peso": 4.0,
+      "custo_real": 102.0,
+      "gap_pct": 0.0,
+      "expandidos": 42,
+      "comprimento": 14
+    },
+    {
+      "peso": 8.0,
+      "custo_real": 102.0,
+      "gap_pct": 0.0,
+      "expandidos": 18,
+      "comprimento": 14
+    },
+    {
+      "peso": 16.0,
+      "custo_real": 128.0,
+      "gap_pct": 25.49019607843137,
+      "expandidos": 17,
+      "comprimento": 14
+    },
+    {
+      "peso": 32.0,
+      "custo_real": 128.0,
+      "gap_pct": 25.49019607843137,
+      "expandidos": 17,
+      "comprimento": 14
+    },
+    {
+      "peso": 64.0,
+      "custo_real": 128.0,
+      "gap_pct": 25.49019607843137,
+      "expandidos": 17,
+      "comprimento": 14
+    },
+    {
+      "peso": 128.0,
+      "custo_real": 128.0,
+      "gap_pct": 25.49019607843137,
+      "expandidos": 17,
+      "comprimento": 14
+    }
+  ],
+  "escalabilidade": [
+    {
+      "tamanho": 4,
+      "semente": 0,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 12,
+      "custo_real": 60.0,
+      "tempo_ms": 0.548699999967539
+    },
+    {
+      "tamanho": 4,
+      "semente": 0,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 12,
+      "custo_real": 60.0,
+      "tempo_ms": 0.48240000000987493
+    },
+    {
+      "tamanho": 4,
+      "semente": 0,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 12,
+      "custo_real": 60.0,
+      "tempo_ms": 0.48540000000230066
+    },
+    {
+      "tamanho": 4,
+      "semente": 1,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 14,
+      "custo_real": 48.0,
+      "tempo_ms": 0.3439000000753367
+    },
+    {
+      "tamanho": 4,
+      "semente": 1,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 14,
+      "custo_real": 48.0,
+      "tempo_ms": 0.5175000000008367
+    },
+    {
+      "tamanho": 4,
+      "semente": 1,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 14,
+      "custo_real": 48.0,
+      "tempo_ms": 0.3871999999773834
+    },
+    {
+      "tamanho": 4,
+      "semente": 2,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 14,
+      "custo_real": 47.0,
+      "tempo_ms": 0.35370000000511936
+    },
+    {
+      "tamanho": 4,
+      "semente": 2,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 14,
+      "custo_real": 47.0,
+      "tempo_ms": 0.5041999999093605
+    },
+    {
+      "tamanho": 4,
+      "semente": 2,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 12,
+      "custo_real": 47.0,
+      "tempo_ms": 0.8993999999802327
+    },
+    {
+      "tamanho": 8,
+      "semente": 0,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 47,
+      "custo_real": 101.0,
+      "tempo_ms": 1.0684999999739375
+    },
+    {
+      "tamanho": 8,
+      "semente": 0,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 46,
+      "custo_real": 101.0,
+      "tempo_ms": 0.9966999999733162
+    },
+    {
+      "tamanho": 8,
+      "semente": 0,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 46,
+      "custo_real": 101.0,
+      "tempo_ms": 0.9845999999242849
+    },
+    {
+      "tamanho": 8,
+      "semente": 1,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 53,
+      "custo_real": 118.0,
+      "tempo_ms": 1.1484000000336891
+    },
+    {
+      "tamanho": 8,
+      "semente": 1,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 51,
+      "custo_real": 118.0,
+      "tempo_ms": 1.0839999999916472
+    },
+    {
+      "tamanho": 8,
+      "semente": 1,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 47,
+      "custo_real": 118.0,
+      "tempo_ms": 1.0412000000314947
+    },
+    {
+      "tamanho": 8,
+      "semente": 2,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 58,
+      "custo_real": 94.0,
+      "tempo_ms": 1.8980999999484993
+    },
+    {
+      "tamanho": 8,
+      "semente": 2,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 57,
+      "custo_real": 94.0,
+      "tempo_ms": 2.5394999998979984
+    },
+    {
+      "tamanho": 8,
+      "semente": 2,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 56,
+      "custo_real": 94.0,
+      "tempo_ms": 1.8224000000373053
+    },
+    {
+      "tamanho": 16,
+      "semente": 0,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 216,
+      "custo_real": 219.0,
+      "tempo_ms": 4.794500000002699
+    },
+    {
+      "tamanho": 16,
+      "semente": 0,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 216,
+      "custo_real": 219.0,
+      "tempo_ms": 4.877899999996771
+    },
+    {
+      "tamanho": 16,
+      "semente": 0,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 216,
+      "custo_real": 219.0,
+      "tempo_ms": 7.736700000009478
+    },
+    {
+      "tamanho": 16,
+      "semente": 1,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 222,
+      "custo_real": 196.0,
+      "tempo_ms": 5.470899999977519
+    },
+    {
+      "tamanho": 16,
+      "semente": 1,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 222,
+      "custo_real": 196.0,
+      "tempo_ms": 8.217800000011266
+    },
+    {
+      "tamanho": 16,
+      "semente": 1,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 220,
+      "custo_real": 196.0,
+      "tempo_ms": 5.726199999912751
+    },
+    {
+      "tamanho": 16,
+      "semente": 2,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 216,
+      "custo_real": 181.0,
+      "tempo_ms": 6.05910000001586
+    },
+    {
+      "tamanho": 16,
+      "semente": 2,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 213,
+      "custo_real": 181.0,
+      "tempo_ms": 5.158499999993182
+    },
+    {
+      "tamanho": 16,
+      "semente": 2,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 208,
+      "custo_real": 181.0,
+      "tempo_ms": 8.072400000060043
+    },
+    {
+      "tamanho": 24,
+      "semente": 0,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 499,
+      "custo_real": 339.0,
+      "tempo_ms": 20.389700000009725
+    },
+    {
+      "tamanho": 24,
+      "semente": 0,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 498,
+      "custo_real": 339.0,
+      "tempo_ms": 14.812300000016876
+    },
+    {
+      "tamanho": 24,
+      "semente": 0,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 497,
+      "custo_real": 339.0,
+      "tempo_ms": 13.447700000028817
+    },
+    {
+      "tamanho": 24,
+      "semente": 1,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 490,
+      "custo_real": 309.0,
+      "tempo_ms": 12.596400000006724
+    },
+    {
+      "tamanho": 24,
+      "semente": 1,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 490,
+      "custo_real": 309.0,
+      "tempo_ms": 17.65879999993558
+    },
+    {
+      "tamanho": 24,
+      "semente": 1,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 490,
+      "custo_real": 309.0,
+      "tempo_ms": 21.732599999950253
+    },
+    {
+      "tamanho": 24,
+      "semente": 2,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 490,
+      "custo_real": 297.0,
+      "tempo_ms": 20.2867000000424
+    },
+    {
+      "tamanho": 24,
+      "semente": 2,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 490,
+      "custo_real": 297.0,
+      "tempo_ms": 19.243599999981598
+    },
+    {
+      "tamanho": 24,
+      "semente": 2,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 489,
+      "custo_real": 297.0,
+      "tempo_ms": 13.17200000005414
+    },
+    {
+      "tamanho": 32,
+      "semente": 0,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 881,
+      "custo_real": 370.0,
+      "tempo_ms": 30.931800000075782
+    },
+    {
+      "tamanho": 32,
+      "semente": 0,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 879,
+      "custo_real": 370.0,
+      "tempo_ms": 32.90819999995165
+    },
+    {
+      "tamanho": 32,
+      "semente": 0,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 874,
+      "custo_real": 370.0,
+      "tempo_ms": 32.491899999968155
+    },
+    {
+      "tamanho": 32,
+      "semente": 1,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 879,
+      "custo_real": 392.0,
+      "tempo_ms": 32.196300000009614
+    },
+    {
+      "tamanho": 32,
+      "semente": 1,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 878,
+      "custo_real": 392.0,
+      "tempo_ms": 30.48490000003312
+    },
+    {
+      "tamanho": 32,
+      "semente": 1,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 878,
+      "custo_real": 392.0,
+      "tempo_ms": 26.337599999919803
+    },
+    {
+      "tamanho": 32,
+      "semente": 2,
+      "algoritmo": "Dijkstra (h = 0)",
+      "expandidos": 885,
+      "custo_real": 365.0,
+      "tempo_ms": 29.907499999922038
+    },
+    {
+      "tamanho": 32,
+      "semente": 2,
+      "algoritmo": "A* (h = Manhattan)",
+      "expandidos": 885,
+      "custo_real": 365.0,
+      "tempo_ms": 31.702900000027512
+    },
+    {
+      "tamanho": 32,
+      "semente": 2,
+      "algoritmo": "A* (w = 2)",
+      "expandidos": 885,
+      "custo_real": 365.0,
+      "tempo_ms": 38.77170000009755
+    }
+  ],
+  "verificacao": {
+    "celulas_amostradas": 14,
+    "admissiveis": 14,
+    "violacoes_admissibilidade": [],
+    "arestas_verificadas": 78,
+    "consistentes": 78
+  }
+}
